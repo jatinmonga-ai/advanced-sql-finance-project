@@ -1,0 +1,41 @@
+Transaction ID,Card ID,Amount,Card Avg,Spike,Risk Level,Explanation,Recommended Action
+8032634,3880,1198.36,20.61,58.15,CRITICAL,"Transaction amount is 1198.36 which is 58.15x the card average of 20.61.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7933270,3801,1906.36,33.93,56.19,CRITICAL,"Transaction amount is 1906.36 which is 56.19x the card average of 33.93.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7649571,3801,1760.08,33.93,51.88,CRITICAL,"Transaction amount is 1760.08 which is 51.88x the card average of 33.93.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7885286,3801,1659.92,33.93,48.93,CRITICAL,"Transaction amount is 1659.92 which is 48.93x the card average of 33.93.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7614487,5061,462.0,9.77,47.28,CRITICAL,"Transaction amount is 462.0 which is 47.28x the card average of 9.77.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+8072644,2583,987.81,21.65,45.63,CRITICAL,"Transaction amount is 987.81 which is 45.63x the card average of 21.65.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7747197,2950,1200.26,26.83,44.73,CRITICAL,"Transaction amount is 1200.26 which is 44.73x the card average of 26.83.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7566552,4982,309.0,7.0,44.13,CRITICAL,"Transaction amount is 309.0 which is 44.13x the card average of 7.0.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7879009,5925,1310.7,29.78,44.02,CRITICAL,"Transaction amount is 1310.7 which is 44.02x the card average of 29.78.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+8072890,227,1200.77,27.41,43.8,CRITICAL,"Transaction amount is 1200.77 which is 43.8x the card average of 27.41.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7935993,965,610.7,14.23,42.93,CRITICAL,"Transaction amount is 610.7 which is 42.93x the card average of 14.23.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7669950,4982,293.0,7.0,41.84,CRITICAL,"Transaction amount is 293.0 which is 41.84x the card average of 7.0.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7623129,3845,1130.45,27.36,41.32,CRITICAL,"Transaction amount is 1130.45 which is 41.32x the card average of 27.36.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7990949,4982,286.76,7.0,40.95,CRITICAL,"Transaction amount is 286.76 which is 40.95x the card average of 7.0.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7503280,1169,1362.23,33.52,40.64,CRITICAL,"Transaction amount is 1362.23 which is 40.64x the card average of 33.52.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7478491,2,1309.71,32.42,40.4,CRITICAL,"Transaction amount is 1309.71 which is 40.4x the card average of 32.42.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7705913,3319,1530.34,38.62,39.63,CRITICAL,"Transaction amount is 1530.34 which is 39.63x the card average of 38.62.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+8063286,3695,1776.3,44.92,39.54,CRITICAL,"Transaction amount is 1776.3 which is 39.54x the card average of 44.92.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7969771,3344,762.93,19.57,38.99,CRITICAL,"Transaction amount is 762.93 which is 38.99x the card average of 19.57.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.
+7737370,3801,1321.98,33.93,38.97,CRITICAL,"Transaction amount is 1321.98 which is 38.97x the card average of 33.93.
+Flagged as SUSPICIOUS in source.",Immediate card block; contact cardholder; full investigation; review merchant and recent transactions; file fraud report.

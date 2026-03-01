@@ -1,0 +1,22 @@
+-- Overall trend: growing — linear trend slope positive (slope 38860.209) indicating gradual increase in total_spend over the period.
+
+-- Highest growth month: March 2010 — 10.63% up, dollar increase to 3,843,725.66,
+
+-- Lowest/negative growth months (red flags): February 2010 (-6.49%, total 3,474,481.58) and April 2010 (-2.71%, total 3,739,474.19). 
+   Investigate causes (campaign pauses, billing timing, seasonality). 
+   lowest growth month: (2010-02-01 00:00:00, -6.49%, 3474481.58)
+
+-- Average monthly growth: 0.61% across the period (mean of provided MoM rates). 
+   avg_growth: 0.6125000000000002
+
+-- Seasonality: not enough data (5 months) to establish reliable seasonal patterns; observed drop in Feb then rebound in Mar suggests event-driven variability rather than a recurring seasonal cycle.
+
+-- Are there months with negative growth?
+   Yes — Feb 2010 and Apr 2010; likely due to operational or timing factors; require transaction-level data to confirm.
+
+-- Is growth accelerating? 
+   Accelerating — second half average MoM > first half average MoM in this sample. 
+   acceleration: accelerating
+
+-- Health signal?
+    Moderate — small positive average growth but multiple negative months and high volatility (sharp -6.49% then +10.63%) warrant monitoring and root-cause analysis.

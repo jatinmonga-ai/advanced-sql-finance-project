@@ -1,0 +1,8 @@
+-- High-value states (e.g., AK, ID, UT, ME) show high average credit limits and large total spend but low card counts — meaning a few customers drive outsized revenue. 
+   Utilization rates around 40–51% suggest available credit is being used moderately, leaving room to grow spend without increasing defaults.
+
+-- So what: 
+   targeting similar customers in states with low card penetration could quickly lift revenue with controllable risk.
+
+-- Recommended action: 
+   run a targeted acquisition campaign in states with low card counts but high average limits (copy lookalike audiences and offer a graded welcome incentive) to scale profitable spend.

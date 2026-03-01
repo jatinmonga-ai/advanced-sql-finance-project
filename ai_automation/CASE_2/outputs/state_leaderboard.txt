@@ -1,0 +1,24 @@
+-- Summary (data-driven, concise)
+Top 3 states by revenue
+
+1. CA: $464,698.48 (21.93%) CA
+464698.48
+21.93%
+
+2. TX: $330,764.39 (15.61%) TX
+330764.39
+15.61%
+
+3. NY: $293,717.61 (13.86%) NY
+293717.61
+13.86%
+
+-- Revenue concentration risk
+
+Top 3 combined = 51.4% of total revenue Concentration_pct: 51.4 . Moderate concentration risk.
+
+-- Other findings
+   Geographic diversification score: 5 (scale 1–10) Diversification_score: 5 — balanced but relies on CA/TX.
+
+-- Risk assessment
+   Revenue is somewhat concentrated (~half from top 3); watch CA/TX dependence. No obvious high-volume/low-avg or low-count/high-spend outliers in this dataset, reducing immediate fraud/VIP flags, but monitor trends over time.

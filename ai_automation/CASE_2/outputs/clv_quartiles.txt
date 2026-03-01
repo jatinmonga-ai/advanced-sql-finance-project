@@ -1,0 +1,24 @@
+-- Revenue by quartile (USD): 
+Q1 8,734,052.02; 
+Q2 4,734,266.90; 
+Q3 3,229,155.47;
+Q4 1,853,455.82. 
+
+Total revenue = 18,550,930.21.
+
+-- Analysis:
+
+-- Q1 supplies 47.1% of revenue (8,734,052.02 / 18,550,930.21). This is very top-heavy — nearly half the business comes from the top 25% of customers.
+   Risk if Q1 churns: High — losing Q1 would immediately remove ~47% of revenue. That is a major single-segment concentration risk; churn among a small set of high-value customers would materially impact cash flow and growth.
+
+-- Q4 contributes ~10.0% of revenue (1,853,455.82 / total). Their average lifetime spend is 6,667.11 (vs Q1 31,417.45). Retention ROI is low per customer; broad, low-cost retention tactics (automation, self-service, cross-sell nudges) are worth testing, but aggressive spend on one-to-one retention for Q4 is likely inefficient.
+
+-- Average lifetime spend gap Q1–Q4: 24,750.34 USD.
+
+-- Distribution health score (1–10): 3.5 — skewed toward top quartile, so unhealthy.
+
+-- Strategic recommendations:
+Prioritize retention and account management for Q1: dedicated success teams, tailored offers, and early churn indicators. Protect ~47% of revenue.
+Grow mid-tier (Q2/Q3) via upsell/cross-sell programs and product adoption to diversify revenue concentration.
+Use low-cost, automated programs to improve Q4 value (lifecycle emails, product education). Avoid high-touch investment in Q4 unless unit economics improve.
+Monitor Q1 churn signals weekly and build playbooks; target shifting revenue mix to reduce Q1 share below ~35% over 12–18 months.

@@ -1,0 +1,6 @@
+-- Customers make the largest total spend at Money Transfer, driven by 22986 transactions (avg 89.65). 
+
+-- This suggests promotional focus there could quickly boost revenue. 
+
+-- Action: 
+   allocate targeted offers and higher-ad frequency to Money Transfer to increase wallet share; measure uplift vs Grocery Stores, Supermarkets.
